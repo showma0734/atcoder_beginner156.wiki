@@ -6,7 +6,7 @@
 
 問題: https://atcoder.jp/contests/abc156/tasks/abc156_a
 
-コード: 
+コード: https://github.com/showma0734/atcoder_beginner156/blob/master/A.rb
 
 ```
 def valid?(n, r)
@@ -29,7 +29,7 @@ end
 
 問題: https://atcoder.jp/contests/abc156/tasks/abc156_b
 
-コード:
+コード: https://github.com/showma0734/atcoder_beginner156/blob/master/B.rb
 
 ```
 def valid?(n, k)

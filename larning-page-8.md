@@ -1,3 +1,40 @@
+# 4/15
+
+##問C:Rally
+
+問題: https://atcoder.jp/contests/abc156/tasks/abc156_c
+
+コード: https://github.com/showma0734/atcoder_beginner156/blob/master/C.rb
+
+```
+def valid?(n, arr)
+  return false unless n.is_a?(Integer)
+  return false unless arr.is_a?(Array)
+  return false unless arr.all?{|obj| obj.is_a?(Integer)}
+  return false if n < 1 || n > 100
+  return false if arr.any?{|num| num < 1 || num > 100}
+  return false if n != arr.size
+  true
+end
+
+def rally(n, arr)
+  return nil unless valid?(n, arr)
+  ave = (arr.sum / n.to_f).round
+  arr.map{|a| (a - ave)**2}.sum    
+end
+```
+
+# beginner151
+問題: https://atcoder.jp/contests/abc151/tasks/abc151_a
+
+コード: https://github.com/showma0734/atcoder_beginner151/blob/master/A.rb
+
+
+問題: https://atcoder.jp/contests/abc151/tasks/abc151_b
+
+コード: https://github.com/showma0734/atcoder_beginner151/blob/master/B.rb
+
+
 # 4/13
 
 ### 新しい問題にチャレンジしました。

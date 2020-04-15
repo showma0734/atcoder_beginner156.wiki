@@ -1,6 +1,6 @@
 # 4/15
 
-##問C:Rally
+## beginner156の続き 問C:Rally
 
 問題: https://atcoder.jp/contests/abc156/tasks/abc156_c
 
@@ -24,7 +24,14 @@ def rally(n, arr)
 end
 ```
 
-# beginner151
+* arr.sumをn.to_fで割り、aroundで四者五入し、平均の値を変数に入れ、arrの値を平均で割り、その合計値を出した。
+
+
+## beginner151にチャレンジ
+
+* どちらも簡単な問題であった。
+* nextメソッド、次の値を返す。
+
 問題: https://atcoder.jp/contests/abc151/tasks/abc151_a
 
 コード: https://github.com/showma0734/atcoder_beginner151/blob/master/A.rb

@@ -32,12 +32,12 @@ end
 * どちらも簡単な問題であった。
 * nextメソッド、次の値を返す。
 
-問題: https://atcoder.jp/contests/abc151/tasks/abc151_a
+問題A: https://atcoder.jp/contests/abc151/tasks/abc151_a
 
 コード: https://github.com/showma0734/atcoder_beginner151/blob/master/A.rb
 
 
-問題: https://atcoder.jp/contests/abc151/tasks/abc151_b
+問題B: https://atcoder.jp/contests/abc151/tasks/abc151_b
 
 コード: https://github.com/showma0734/atcoder_beginner151/blob/master/B.rb
 
